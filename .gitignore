@@ -1,0 +1,141 @@
+Here’s a **standard `.gitignore` for C# / .NET projects** (works for **Visual Studio**, **.NET Core**, **.NET 5+**, ASP.NET, etc.).
+This is based on the official GitHub template and covers the vast majority of cases.
+
+You can create a file named `.gitignore` in your repository root and paste this:
+
+```gitignore
+##################################################
+# Build results
+##################################################
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+##################################################
+# Visual Studio files
+##################################################
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+##################################################
+# Rider / VS Code
+##################################################
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+##################################################
+# OS generated files
+##################################################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+##################################################
+# NuGet
+##################################################
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+##################################################
+# .NET Core
+##################################################
+project.assets.json
+*.runtimeconfig.dev.json
+
+##################################################
+# Test results
+##################################################
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+
+##################################################
+# Publish output
+##################################################
+publish/
+*.publishproj
+
+##################################################
+# Resharper
+##################################################
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+##################################################
+# Azure / deployment
+##################################################
+*.PublishSettings
+*.azurePubxml
+*.pubxml.user
+
+##################################################
+# Logs & temp files
+##################################################
+*.log
+*.tmp
+*.temp
+*.cache
+
+##################################################
+# Generated files
+##################################################
+Generated_Code/
+
+##################################################
+# Entity Framework
+##################################################
+*.mdf
+*.ldf
+
+##################################################
+# Local secrets
+##################################################
+secrets.json
+appsettings.Development.json
+
+##################################################
+# IIS Express
+##################################################
+IISExpress/
+```
+
+---
+
+✅ **What this ignores**
+
+* Compiled binaries (`bin/`, `obj/`)
+* Visual Studio local settings
+* NuGet packages & caches
+* Test output
+* Logs & temp files
+* Local secrets and dev configs
+
+---
+
+If you want, I can also give you a **leaner modern .NET `.gitignore`** (recommended for new .NET 6/7/8 projects) or a version tailored specifically for:
+
+* ✅ ASP.NET Core
+* ✅ Blazor
+* ✅ MAUI
+* ✅ Unity (C# but very different)
+* ✅ Docker + .NET projects
+
+Just tell me your project type 👍.
